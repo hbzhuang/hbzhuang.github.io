@@ -13,5 +13,5 @@ authors:
 - Jou-Ming Chang
 - Xiaohua Jia
 links:
-  Paper: https://ieeexplore.ieee.org/abstract/document/21353
+  Paper: https://ieeexplore.ieee.org/document/11817496
 ---
